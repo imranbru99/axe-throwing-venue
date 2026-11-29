@@ -249,5 +249,7 @@ Staff: briefing and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
